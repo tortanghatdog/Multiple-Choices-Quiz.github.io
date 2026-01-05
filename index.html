@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Multiple Choice Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width:800px;
+            margin:20px auto;
+            padding:0 16px;
+        }
+        button {
+            margin:10px;
+            padding:8px 12px;
+        }
+    </style>
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>Multiple Choice Quiz</h1>
+    <hr>
+    <form id="quizForm">
+        <div class="question">
+            <p>1. Which keyword declares a variable?</p>
+            <input type="radio" name="q1" value="var">A. var<br>
+            <input type="radio" name="q1" value="print">B. print<br>
+            <div id="result1" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>2. Which symbol starts a comment?</p>
+            <input type="radio" name="q2" value="//">A. //<br>
+            <input type="radio" name="q2" value="##">B. ##<br>
+            <div id="result2" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>3. Which type stores text?</p>
+            <input type="radio" name="q3" value="String">A. String<br>
+            <input type="radio" name="q3" value="Number">B. Number<br>
+            <div id="result3" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>4. Which operator adds values?</p>
+            <input type="radio" name="q4" value="+">A. +<br>
+            <input type="radio" name="q4" value="=">B. =<br>
+            <div id="result4" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>5. Which keyword defines a function?</p>
+            <input type="radio" name="q5" value="function">A. function<br>
+            <input type="radio" name="q5" value="define">B. define<br>
+            <div id="result5" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>6. Which value means no data?</p>
+            <input type="radio" name="q6" value="null">A. null<br>
+            <input type="radio" name="q6" value="zero">B. zero<br>
+            <div id="result6" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>7. Which method shows output in the browser console?</p>
+            <input type="radio" name="q7" value="console.log">A. console.log<br>
+            <input type="radio" name="q7" value="print">B. print<br>
+            <div id="result7" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>8. Which bracket starts a code block?</p>
+            <input type="radio" name="q8" value="{">A. {<br>
+            <input type="radio" name="q8" value="(">B. (<br>
+            <div id="result8" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>9. Which keyword repeats code in a loop?</p>
+            <input type="radio" name="q9" value="for">A. for<br>
+            <input type="radio" name="q9" value="while">B. while<br>
+            <div id="result9" class="result"></div>
+        </div>
+        
+        <div class="question">
+            <p>10. Which file extension belongs to JavaScript?</p>
+            <input type="radio" name="q10" value=".js">A. .js<br>
+            <input type="radio" name="q10" value=".html">B. .html<br>
+            <div id="result10" class="result"></div>
+        </div>
+        
+        <button type="button" onclick="submitQuiz()">Submit</button>
+    </form>
+    <div id="score"></div>
+</body>
+</html>
